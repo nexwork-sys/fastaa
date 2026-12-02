@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Fastaa Admin",
+    "slug": "fastaa-admin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.fastaa.admin",
+      "versionCode": 1,
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Fastaa aapki location sirf nearby shops / shop location ke liye use karta hai."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Fastaa ko photos chahiye (shop / product / payment screenshot upload ke liye)."
+        }
+      ]
+    ]
+  }
+}
